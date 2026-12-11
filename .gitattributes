@@ -1,0 +1,14 @@
+﻿# 统一换行符，避免 Windows/Linux 差异导致整文件 diff
+* text=auto eol=lf
+
+# 翻译脚本按文本处理，便于在线浏览与 diff
+*.rpy text eol=lf
+*.rpyc binary
+*.txt text eol=lf
+*.md text eol=lf
+
+# 字体走 Git LFS 之外的普通二进制
+*.otf binary
+*.ttf binary
+*.png binary
+*.jpg binary

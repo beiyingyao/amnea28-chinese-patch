@@ -1,0 +1,18 @@
+﻿# Ren'Py 运行时产物
+*.rpyc
+*.rpymc
+*.rpa
+*.rpyb
+*.bak
+*.old
+*.orig
+cache/
+saves/
+log.txt
+errors.txt
+traceback.txt
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

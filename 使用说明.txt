@@ -1,0 +1,59 @@
+========================================
+失忆症28：双重永恒 Steam简体中文汉化包
+Amnea 28: Two Eternities — Chinese Patch
+========================================
+
+版本：1.1（修复菜单与字幕显示）
+适用版本：Amnea 28: Two Eternities 1.0（Ren'Py 8.1.1）
+
+【汉化内容】
+· 全部游戏剧情文本（共通线 + 全部角色线 + 结局 + 后日谈 + 小剧场）
+· 主菜单、游戏内菜单、设置菜单、存档界面
+· 手机聊天界面、短信、词典、成就、流程图等界面文本
+
+【安装方法】
+1. 完全退出游戏
+2. 把本压缩包里的 game 文件夹，直接拖到游戏根目录覆盖
+   游戏根目录一般位于：
+   ...\steamapps\common\Amnea 28 Two Eternities\
+   覆盖后应该变成：
+   ...\Amnea 28 Two Eternities\game\tl\Chinese\
+   ...\Amnea 28 Two Eternities\game\fonts\NotoSansSC-Regular.otf
+3. 启动游戏，即为中文
+
+【卸载方法】
+删除游戏目录下的 game\tl\Chinese 整个文件夹即可恢复原文。
+（game\fonts\NotoSansSC-Regular.otf 可一并删除，不影响原版）
+
+【常见问题】
+
+Q: 界面文字显示成一排方框 □□□ 或完全空白？
+A: 说明中文字体没有生效。请确认：
+   · game\fonts\NotoSansSC-Regular.otf 存在，且大小约 15.7 MB
+   · game\tl\Chinese\zz_apply.rpy 存在
+   · 安装时游戏必须完全退出，否则文件会覆盖失败
+
+Q: 装完还是俄文？
+A: 检查 game\tl\Chinese 目录下是否有 .rpy 文件（74 个）。
+   首次启动游戏会重新编译，稍等片刻即可。
+
+Q: 想改回原版语言？
+A: 删除 game\tl\Chinese 文件夹即可。
+
+Q: 字体太大或太小？
+A: 本汉化包不改变原版字号与布局，只替换字体文件。
+
+【技术说明】
+原版界面字体（Underdog、Neucha、PT Sans 等）只有西里尔与拉丁字形，
+没有简体汉字，中文渲染后会变成方格或空白。
+本补丁通过 Ren'Py 的 config.font_replacement_map 在引擎层把这些字体
+统一替换为 Noto Sans SC，因此不影响排版与字号。
+
+注意：映射表的值必须是 (字体, 粗体, 斜体) 三元组。
+写成纯字符串会让 Ren'Py 在渲染时按字符解包而崩溃，
+这是 1.0 版本菜单空白的根本原因。
+
+【版权】
+本汉化为北樱妖使用大肥鱼deepseek-v4.1-flash自制，仅供学习交流，请勿用于商业用途。
+游戏版权归原作者所有，请支持正版。
+有需可联系QQ402585280
