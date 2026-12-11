@@ -1,5 +1,11 @@
 ﻿# 【Amnea28：Two Eternities】Steam 简体中文汉化包
 
+<p align="center">
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg" alt="License: CC BY-SA 4.0"></a>
+  <img src="https://img.shields.io/badge/Platform-Steam-blue" alt="Steam">
+  <img src="https://img.shields.io/badge/Ren'Py-8.1.1-green" alt="Ren'Py">
+</p>
+
 > **Amnea 28: Two Eternities** 简体中文汉化补丁
 > 适用版本：Steam 版 1.0（Ren'Py 8.1.1）
 
@@ -118,12 +124,56 @@ game/
 
 ---
 
+## 授权 / License
+
+本汉化包采用**分层授权**，不同部分适用不同协议。完整声明见 [`LICENSE.txt`](LICENSE.txt)。
+
+| 内容 | 授权 | 权利人 |
+| --- | --- | --- |
+| 🀄 **汉化翻译文本**（字幕、界面、名词译法） | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 北樱妖 |
+| 💻 **汉化脚本代码**（字体映射、语言强制启用） | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 北樱妖 |
+| 🔤 **Noto Sans SC 字体** | [SIL OFL 1.1](https://scripts.sil.org/OFL) | Google / Adobe |
+| 🎮 **游戏原作内容**（剧情 / 美术 / 音乐 / 程序） | **不属于本声明范围** | 原作者及发行方 |
+
+协议全文：[简体中文](LICENSE-CC-BY-SA-4.0-zh.txt) · [English](LICENSE-CC-BY-SA-4.0.txt)
+
+### 您可以
+
+- **共享** — 以任何媒介或格式复制、发行本汉化文本
+- **演绎** — 修改、转换或以本汉化文本为基础进行创作
+- 用于任何目的，包括商业目的
+
+### 但必须遵守
+
+- **署名（BY）** — 给出适当署名，提供协议链接，并说明是否作出修改
+- **相同方式共享（SA）** — 若再创作，必须以相同协议分发您的贡献
+- **不得增加限制** — 不得以法律或技术手段限制他人行使协议允许的权利
+
+### 重要限制
+
+> ⚠️ 本授权**仅覆盖汉化者自行创作的翻译文本与脚本代码**。
+> 汉化者对游戏原作内容不享有任何权利，也无权就此作出授权。
+>
+> 本汉化包是原游戏的衍生作品，使用它仍须以**合法持有正版游戏**为前提。
+> CC BY-SA 的"相同方式共享"条款仅约束对本汉化文本的再分发，不约束游戏原作。
+
+### 转载署名格式
+
+```
+《Amnea 28: Two Eternities》简体中文汉化包
+原作汉化：北樱妖
+来源：https://github.com/beiyingyao/amnea28-chinese-patch
+授权：CC BY-SA 4.0
+```
+
+---
+
 ## 致谢与版权
 
 - 汉化制作：**北樱妖**（使用 大肥鱼 deepseek-v4.1-flash 自制）
 - 字体：Noto Sans SC（SIL Open Font License 1.1）
 
-本汉化仅供学习交流使用，**请勿用于商业用途**。
+汉化文本与脚本采用 **CC BY-SA 4.0** 授权，详见 [LICENSE.txt](LICENSE.txt)。
 游戏版权归原作者所有，请支持正版。
 
 有问题可联系 QQ：402585280
@@ -131,3 +181,4 @@ game/
 ---
 
 ⭐ 如果这个汉化对你有帮助，欢迎点个 Star！
+
